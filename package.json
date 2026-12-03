@@ -22,7 +22,8 @@
     "check:production": "node scripts/check-production.mjs",
     "format:check": "prettier --check src scripts/*.ts e2e *.ts *.json",
     "demo:offline": "node scripts/offline-server.mjs",
-    "pack:demo": "npm run build && node scripts/pack-demo.mjs"
+    "pack:demo": "npm run build && node scripts/pack-demo.mjs",
+    "test:e2e:deployed": "node scripts/playwright.mjs test --config playwright.deployed.config.ts"
   },
   "dependencies": {
     "react": "^19.0.0",

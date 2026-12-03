@@ -1,0 +1,36 @@
+name: Verify public deployment
+on:
+  workflow_dispatch:
+    inputs:
+      website_url:
+        description: Public HTTPS Vercel production origin (no login required)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  deployed-browser-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Verify public site with sandboxed Chrome
+        run: npm run test:e2e:deployed
+        env:
+          PLAYWRIGHT_CHANNEL: chrome
+          DEPLOYED_URL: ${{ inputs.website_url }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deployed-verification-evidence
+          path: |
+            work/e2e-deployed-results.json
+            playwright-report/deployed/
+            test-results/
+            results/desktop-overview.png
+            results/mobile-solver.png
