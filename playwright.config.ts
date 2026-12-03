@@ -7,6 +7,8 @@ export default defineConfig({
   use: {
     baseURL: "http://127.0.0.1:5175",
     headless: true,
+    // CI uses the runner-installed Chrome covered by its existing AppArmor profile.
+    channel: process.env.PLAYWRIGHT_CHANNEL === "chrome" ? "chrome" : undefined,
     launchOptions: { chromiumSandbox: true },
     screenshot: "only-on-failure",
     trace: "retain-on-failure",
