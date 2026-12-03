@@ -63,7 +63,11 @@ export function Playback({
       </button>
       <label>
         Speed
-        <select value={p.speed} onChange={(e) => p.setSpeed(+e.target.value)}>
+        <select
+          aria-label="Speed"
+          value={p.speed}
+          onChange={(e) => p.setSpeed(+e.target.value)}
+        >
           <option value={700}>Slow</option>
           <option value={200}>Normal</option>
           <option value={30}>Fast</option>

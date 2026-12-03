@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-03T22:24:39.223513+00:00",
+  "scope": "Tracked current source and local history; heuristic scan is not a guarantee against every possible secret",
+  "historyCommitsScanned": 1,
+  "commonCredentialPatternsFound": 0,
+  "currentDocumentationAbsolutePathRemoved": true,
+  "historyNote": "Original commit retains the historical project-directory path in AI_USAGE_LOG.md; no application dependency or credential. History is preserved.",
+  "excluded": [
+    "node_modules",
+    "dist",
+    "coverage",
+    ".cache",
+    "work",
+    "release",
+    "environment files",
+    "common private-key formats",
+    "local Playwright screenshots"
+  ],
+  "githubAuthentication": "pending browser login",
+  "repositoryCreated": false
+}

@@ -1,6 +1,6 @@
 # Testing and verification
 
-Evidence generated at 2026-12-03T21:49:27.404Z, runtime v24.14.0 (darwin). Source/config SHA-256: 6f82b6ab9ab9e83e6a10451d3ffe947b88e1ecf2432ce92f62e789068c02b77e.
+Evidence generated at 2026-12-03T22:22:36.818Z, runtime v24.14.0 (darwin). Source/config SHA-256: 2eed544359c93a7aa0cfa7f2480252ec272dcee0166dc82aa8344549444a5863.
 
 | Check | Actual outcome |
 |---|---|

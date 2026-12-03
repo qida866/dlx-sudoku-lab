@@ -32,3 +32,6 @@ No project secrets or environment variables are required. The local offline rele
 ## Deployment behavior
 
 CI runs on main pushes and PRs. The optional GitHub Pages workflow is manual-only. Do not dispatch it unless publication is approved. Importing this repository into Vercel and clicking Deploy is also a separate publication action; see VERCEL_DEPLOYMENT.md.
+
+## GitHub CLI installation on this machine
+Git 2.50.1 is available. Homebrew installation of gh failed because the host cannot start its nested sandbox. Official GitHub CLI 2.106.0 for macOS ARM64 was downloaded into the ignored `.cache/github-cli/gh_2.106.0_macOS_arm64/bin/gh`; its SHA-256 matched the GitHub release digest. No sandbox protections were disabled. This local tool is not part of the uploaded source; teammates can install GitHub CLI using https://cli.github.com/. Authentication uses the GitHub browser device-login flow.

@@ -3,7 +3,7 @@
 This is a record of actions observed during this build, not invented student experience. No team member contributions, instructor approval or personal reflections are claimed.
 
 ## Actual assistance
-The user supplied the complete project requirements and authorized direct implementation in /Users/qida/dlx-sudoku-lab. The assistant read the complete prompt and inspected the empty folder, implemented algorithms, React pages, real trace snapshots, a worker benchmark, seeded dataset generation, tests, documentation and deployment configuration. Core search and UI code were generated with AI assistance and then exercised using automated tests and browser tools. No subagents were used. Runtime solving requires no AI service.
+The user supplied the complete project requirements and authorized direct implementation in the dlx-sudoku-lab project directory. The assistant read the complete prompt and inspected the empty folder, implemented algorithms, React pages, real trace snapshots, a worker benchmark, seeded dataset generation, tests, documentation and deployment configuration. Core search and UI code were generated with AI assistance and then exercised using automated tests and browser tools. No subagents were used. Runtime solving requires no AI service.
 
 ## Observed failures and corrections
 1. Initial npm installation could not resolve registry hosts in the restricted environment. Network permission was requested; installation then succeeded, with the npm cache inside the project.
@@ -23,3 +23,6 @@ Students must read and explain the invariant, reverse restoration and experiment
 
 ## Submission audit — December 3, 2026
 The agent found and fixed refresh routing, baseline validation timing, late deadline classification after a solution limit, unnecessary first-column scans, end-of-trace replay, a clipped search-tree row, numeric cell replacement, and benchmark input/export handling. Five regression tests were added. Chromium headless-shell and full-browser launches were investigated with chromiumSandbox=true; the host process restriction persisted. No OS security was disabled. New reports are generated from recorded evidence rather than historical hardcoded counts. Actual updated outcomes are in TESTING_AND_VERIFICATION.md; no member contribution is inferred.
+
+## Private GitHub upload preparation
+A later ordinary-terminal verification report recorded 8/9 passing Playwright scenarios in both development and production, including actual CSV/JSON downloads. The remaining failure was an exact accessible-label lookup for Speed. The selector now has an explicit aria-label. The agent reran verification: core/type/lint/build checks passed; this host still denied standalone Chromium launch. The earlier report is retained under results/archive/pre-upload-verification.json. No OS security settings were changed.

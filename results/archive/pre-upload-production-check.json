@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-03T22:11:45.115Z",
+  "scope": "Local HTTP and artifact checks; not a Vercel deployment or browser test",
+  "checks": [
+    {
+      "check": "SPA route /",
+      "passed": true
+    },
+    {
+      "check": "SPA route /solver",
+      "passed": true
+    },
+    {
+      "check": "SPA route /solver/",
+      "passed": true
+    },
+    {
+      "check": "SPA route /lab",
+      "passed": true
+    },
+    {
+      "check": "SPA route /benchmark",
+      "passed": true
+    },
+    {
+      "check": "SPA route /learn",
+      "passed": true
+    },
+    {
+      "check": "Asset compute.worker-ByFFG13c.js",
+      "passed": true
+    },
+    {
+      "check": "Asset index-BofHi_a0.js",
+      "passed": true
+    },
+    {
+      "check": "Asset index-Ccu6RJIp.css",
+      "passed": true
+    },
+    {
+      "check": "Recorded benchmark JSON: 720 rows",
+      "passed": true
+    },
+    {
+      "check": "Missing JS returns 404",
+      "passed": true
+    },
+    {
+      "check": "Vercel static output and SPA rewrite configuration",
+      "passed": true
+    }
+  ]
+}

@@ -24,3 +24,7 @@ results/*-run.txt
 results/*-verification-old.json
 
 release/
+
+# Local Playwright visual checkpoints
+results/desktop-overview.png
+results/mobile-solver.png

@@ -1,6 +1,6 @@
 # Final delivery report
 
-DLX Sudoku Lab: browser-only React/TypeScript/Vite exact-cover teaching and experiment application. Evidence date 2026-12-03T21:49:27.404Z. Local preparation is complete with the verification gaps below; no public deployment or remote push has been performed.
+DLX Sudoku Lab: browser-only React/TypeScript/Vite exact-cover teaching and experiment application. Evidence date 2026-12-03T22:22:36.818Z. Local preparation is complete with the verification gaps below; no public deployment or remote push has been performed.
 
 ## Completed features and scope
 - Implemented and verified by unit/invariant/oracle tests: four solver families, six configurations, true circular linked DLX, reversible Cover/Uncover, reconstruction, bounded solution counting, independent validator, 729×324/2916 encoding. 31/31 tests passed.

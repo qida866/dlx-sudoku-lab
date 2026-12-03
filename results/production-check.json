@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T21:49:17.374Z",
+  "checkedAt": "2026-12-03T22:22:27.201Z",
   "scope": "Local HTTP and artifact checks; not a Vercel deployment or browser test",
   "checks": [
     {
@@ -31,11 +31,11 @@
       "passed": true
     },
     {
-      "check": "Asset index-BofHi_a0.js",
+      "check": "Asset index-Ccu6RJIp.css",
       "passed": true
     },
     {
-      "check": "Asset index-Ccu6RJIp.css",
+      "check": "Asset index-ZcNbtvQA.js",
       "passed": true
     },
     {
