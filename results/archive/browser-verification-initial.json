@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "method": "Supported in-app browser with Playwright locators and accessibility/screenshot observations",
+  "developmentURL": "http://127.0.0.1:5173/",
+  "productionURL": "http://127.0.0.1:4173/",
+  "passed": [
+    "Navigation across all five pages",
+    "Editable cell, reset and clear",
+    "Unique solution and independent validation",
+    "Invalid, unsatisfiable and multiple-solution detection",
+    "Algorithm and preset selection",
+    "Pause/resume/step",
+    "Actual dead-end index 5 and uncover index 6",
+    "Actual linked-node restoration projection",
+    "Real worker benchmark, all five charts and cancellation",
+    "Learn and presentation toggle",
+    "ArrowRight keyboard focus",
+    "390x844 mobile document width=390",
+    "1440x1000 desktop overview visual inspection",
+    "Production bundled worker solve and solution validation",
+    "Production reference experiment loaded",
+    "No captured production console errors"
+  ],
+  "notVerified": [
+    "Standalone Playwright suite: sandbox denied Chromium process launch",
+    "Downloaded CSV/JSON file round trip",
+    "Safari/Firefox",
+    "Physical projector",
+    "GitHub Pages remote deployment"
+  ]
+}

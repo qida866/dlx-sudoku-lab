@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-03T21:52:11.251553+00:00",
+  "scope": "CLI-created CSV/JSON artifacts, not browser downloads",
+  "rows": 720,
+  "checks": [
+    "JSON/CSV puzzle, algorithm, status, validity and total-time values match for all 720 records",
+    "N/A cover metrics preserved",
+    "public benchmark equals source recorded benchmark"
+  ],
+  "passed": true
+}

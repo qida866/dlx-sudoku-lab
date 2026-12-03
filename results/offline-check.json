@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-12-03T21:55:52.115Z",
+  "scope": "Packaged dist served by bundled dependency-free HTTP server; network-disconnected browser rehearsal remains manual",
+  "passed": true,
+  "checks": [
+    "/",
+    "/solver",
+    "/lab",
+    "/benchmark",
+    "/learn",
+    "/benchmark.json"
+  ]
+}

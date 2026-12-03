@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-03T21:52:11.252144+00:00",
+  "method": "Supported Codex in-app browser with documented Playwright locators, accessibility observations and screenshots; separate from standalone test runner",
+  "productionURL": "http://127.0.0.1:4173/",
+  "passed": [
+    "All five pages; overview entry buttons and home navigation",
+    "Refresh on /solver, /lab, /benchmark and /learn preserves page; Back/Forward restores route",
+    "Presentation toggle and exit",
+    "Numeric overwrite, reset, clear and ArrowRight focus",
+    "All six configurations solve Easy with unique status and independent PASS",
+    "All nine presets: Easy/Medium/Hard/Extremely Hard/Already Solved unique, Invalid input rejected, Unsolvable no solution, Multiple/Empty stop after two",
+    "Solver worker cancellation returns enabled Solve button",
+    "All three teaching examples and minimum column selection render actual linked SVG",
+    "Guaranteed first-column example: DEAD-END at index 5 followed by UNCOVER B at index 6",
+    "Candidate mapping updates for row 9: constraints 74/156/183/300",
+    "End-of-trace Replay restarts and Pause stops; Rewind/Step exercised",
+    "Production worker Quick check: six measured runs, complete and independently validated; five charts rendered",
+    "Long benchmark cancellation reports retained completed measurements",
+    "Recorded experiment loads updated machine/configuration metadata",
+    "No horizontal overflow at 390px Solver or 338px Lab/Solver; 1440x1000 desktop overview visually inspected",
+    "No captured production browser console errors"
+  ],
+  "notVerified": [
+    "Standalone Playwright development and production suites: all nine scenarios in each blocked before assertions by host Chromium launch restriction",
+    "Browser CSV/JSON file round trip: buttons clicked but in-app browser download-event waits timed out for both; no downloaded file path obtained. CLI CSV/JSON contents independently checked in export-artifact-check.json",
+    "Safari/Firefox and physical classroom projector",
+    "Remote GitHub CI and Vercel/GitHub Pages deployment"
+  ],
+  "exportAttempt": {
+    "JSON": "no download event within 15 seconds",
+    "CSV": "no download event within 5 seconds"
+  }
+}

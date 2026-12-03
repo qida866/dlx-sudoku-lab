@@ -1,0 +1,24 @@
+export const parse = (s: string) => s.split("").map(Number);
+const easy =
+  "530070000600195000098000060800060003400803001700020006060000280000419005000080079";
+const hard =
+  "100007090030020008009600500005300900010080002600004000300000010040000007007000300";
+export const presets: Record<string, number[]> = {
+  Easy: parse(easy),
+  Medium: parse(
+    "000260701680070090190004500820100040004602900050003028009300074040050036703018000",
+  ),
+  Hard: parse(
+    "000000010400000000020000000000050407008000300001090000300400200050100000000806000",
+  ),
+  "Extremely Hard": parse(hard),
+  "Already Solved": parse(
+    "534678912672195348198342567859761423426853791713924856961537284287419635345286179",
+  ),
+  "Invalid Puzzle": parse("550070000" + easy.slice(9)),
+  "Unsolvable Puzzle": parse("531070000" + easy.slice(9)),
+  "Multiple Solutions": Array(81)
+    .fill(0)
+    .map((_, i) => (i < 9 ? i + 1 : 0)),
+  "Empty Board": Array(81).fill(0),
+};
