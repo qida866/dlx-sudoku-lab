@@ -1,14 +1,14 @@
 # Final delivery report
 
-DLX Sudoku Lab: browser-only React/TypeScript/Vite exact-cover teaching and experiment application. Evidence date 2026-12-03T22:22:36.818Z. Local preparation is complete with the verification gaps below; no public deployment or remote push has been performed.
+DLX Sudoku Lab: browser-only React/TypeScript/Vite exact-cover teaching and experiment application. Evidence date 2026-12-03T22:45:27.688Z. Private repository: https://github.com/qida866/dlx-sudoku-lab. Upload: pending. No public website deployment has occurred. GitHub Actions has not completed a remote run yet.
 
 ## Completed features and scope
 - Implemented and verified by unit/invariant/oracle tests: four solver families, six configurations, true circular linked DLX, reversible Cover/Uncover, reconstruction, bounded solution counting, independent validator, 729×324/2916 encoding. 31/31 tests passed.
 - Implemented and observed in the supported browser: five pages, editing and edge statuses, actual-event playback, local matrix, linked-node and bounded-tree visualizations, guaranteed backtrack, worker solving/benchmarking, charts and presentation controls. Exact observations are listed in docs/TESTING_AND_VERIFICATION.md; do not infer exhaustive coverage of every combination.
 - Implemented and locally checked: refresh-safe routes, production assets, static hosting configuration, dependency-free offline HTTP server, reproducible recorded data, source/dataset/tests/documentation and four-person guide.
-- Implemented but not fully verified: standalone Playwright scenarios (host launch blocker), browser CSV/JSON download round trips (both download-event waits timed out), remote CI, Vercel/Pages routing after deployment, cross-browser behavior and physical classroom projector.
+- Implemented but not fully verified: standalone Playwright scenarios (host launch blocker), browser CSV/JSON download round trips (both download-event waits timed out), Vercel/Pages routing after deployment, cross-browser behavior and physical classroom projector.
 - Partial relative to original prompt: 40 unique generated puzzles are four clue-count groups, not calibrated Easy/Medium/Hard/Challenging classes. Presentation mode enlarges the view; it does not invoke OS fullscreen. Visualization is a bounded projection/recording, not a full live-recursion debugger.
-- Not performed: public deployment, GitHub push, paid resources, measured memory study, completed personal reports/peer scores or a final slide deck (a 14-slide outline and handbook draft are provided).
+- Not performed: public deployment, paid resources, measured memory study, completed personal reports/peer scores or a final slide deck (a 14-slide outline and handbook draft are provided).
 
 ## Actual tests
 - unit: **passed** (31/31).
@@ -20,7 +20,7 @@ DLX Sudoku Lab: browser-only React/TypeScript/Vite exact-cover teaching and expe
 - e2e: **blocked**.
 - e2e-production: **blocked**.
 
-Coverage: 100% lines, 97.12% branches, 100% functions for core algorithms and benchmark utilities. Full evidence: results/verification.json, production-check.json, playwright-diagnostic.json, browser-verification.json and export-artifact-check.json. All 720 CLI CSV/JSON records were checked for matching identity, validity, status, timing and N/A values; this does not verify browser downloads. Browser observations are separate from the blocked CLI E2E suite.
+Coverage: 100% lines, 97.12% branches, 100% functions for core algorithms and benchmark utilities. Full evidence: results/verification.json, production-check.json, playwright-diagnostic.json, browser-verification.json and export-artifact-check.json. All 720 CLI CSV/JSON records were checked for matching identity, validity, status, timing and N/A values; this does not verify browser downloads. Browser observations and blocked local CLI E2E runs are separate from remote CI. GitHub Actions has not completed a remote run yet.
 
 ## Actual benchmark results
 | Configuration | Valid / runs | Timeouts | Median ms | Q1–Q3 ms | Median nodes | Median backtracks |
@@ -43,7 +43,7 @@ Measured at 2026-12-03T21:47:47.190Z; {"runtime":"v24.14.0","platform":"darwin",
 - Documentation/report generation now derives outcomes from evidence instead of fixed historical counts.
 
 ## GitHub and deployment readiness
-Source control preparation includes .gitignore, lockfile, Node version, CI, PR template and GITHUB_SETUP.md. Local commit status should be checked with git log -1 and git status; the report does not claim a remote repository exists. User must create an empty GitHub repository and explicitly choose to push.
+Source control preparation includes .gitignore, lockfile, Node version, CI, PR template and GITHUB_SETUP.md. Local commit status should be checked with git log -1 and git status; see the recorded remote status below. Private repository: https://github.com/qida866/dlx-sudoku-lab. Upload: pending. No public website deployment has occurred. GitHub Actions has not completed a remote run yet.
 
 Vercel settings: Framework Vite; root directory .; install npm ci; build npm run build; output dist; Node 22.x; no environment variables. Leave BASE_PATH unset. vercel.json provides SPA rewrites. Local production checks are not evidence of successful Vercel deployment. Follow VERCEL_DEPLOYMENT.md only when ready to approve public deployment; verify all deep links and worker actions on the resulting HTTPS URL. No backend, localhost dependency, account or external AI service is needed by the compiled client.
 

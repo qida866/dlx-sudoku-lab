@@ -2,13 +2,13 @@
 
 ## Repository access and local setup
 
-The repository owner creates an empty GitHub repository and pushes the prepared local main branch using GITHUB_SETUP.md. For a private repository, invite the other three actual GitHub accounts under Settings → Collaborators (or organization team access). Members accept their invitations. No invitations or pushes were sent by the development agent.
+The private repository is https://github.com/qida866/dlx-sudoku-lab. For a private repository, invite the other three actual GitHub accounts under Settings → Collaborators (or organization team access). Members accept their invitations. No invitations or pushes were sent by the development agent.
 
 Use your own GitHub authentication (SSH key or HTTPS credential manager). Do not share credentials or commit tokens. Each member configures their own name/email locally before contributing.
 
 ```bash
-git clone https://github.com/OWNER/REPOSITORY.git
-cd REPOSITORY
+git clone https://github.com/qida866/dlx-sudoku-lab.git
+cd dlx-sudoku-lab
 # Use Node 22 LTS; .nvmrc is supplied if you use nvm.
 npm ci
 npm run dev
@@ -88,3 +88,6 @@ Complete AI_REFLECTION_TEMPLATE.md's five prompts and PEER_REVIEW_TEMPLATE.md us
 ## Coordinated rehearsal and release
 
 Follow docs/DEMO_SCRIPT.md. Assign one operator, one narrator, one timekeeper and one backup-results holder for each segment. Test the classroom laptop and projector before class. Use the recorded run for results discussion rather than waiting for a full benchmark live. Run `npm run pack:demo` before going offline and transfer the generated release archive to the presentation laptop. See docs/OFFLINE_DEMO.md. Public Vercel publishing is a separate owner-approved step in VERCEL_DEPLOYMENT.md; local readiness does not mean a deployment exists.
+
+## Invite the other three teammates
+The owner opens https://github.com/qida866/dlx-sudoku-lab/settings/access, chooses **Add people**, searches each teammate’s exact GitHub username or email, selects the intended account and sends the invitation. Repeat for the other two members. Teammates must accept before cloning the private repository. Confirm identities and grant only the access the team needs. No invitations have been sent by the agent. Never make the repository public just to grant teammate access.

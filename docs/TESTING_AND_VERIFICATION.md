@@ -1,6 +1,6 @@
 # Testing and verification
 
-Evidence generated at 2026-12-03T22:22:36.818Z, runtime v24.14.0 (darwin). Source/config SHA-256: 2eed544359c93a7aa0cfa7f2480252ec272dcee0166dc82aa8344549444a5863.
+Evidence generated at 2026-12-03T22:45:27.688Z, runtime v24.14.0 (darwin). Source/config SHA-256: 2eed544359c93a7aa0cfa7f2480252ec272dcee0166dc82aa8344549444a5863.
 
 | Check | Actual outcome |
 |---|---|
@@ -40,6 +40,6 @@ Method: Supported Codex in-app browser with documented Playwright locators, acce
 - Safari/Firefox and physical classroom projector
 - Remote GitHub CI and Vercel/GitHub Pages deployment
 
-Standalone Playwright has nine scenarios each in development and production configurations. A launch failure before assertions is blocked, not passed. macOS denied MachPortRendezvous registration to the spawned Chromium process. Both shell and full Chromium were investigated with chromiumSandbox=true; no OS protections were disabled. See results/playwright-diagnostic.json. Run npm run browsers and npm run verify in a normal terminal/CI. GitHub CI is configured but has not run remotely.
+Standalone Playwright has nine scenarios each in development and production configurations. A launch failure before assertions is blocked, not passed. macOS denied MachPortRendezvous registration to the spawned Chromium process. Both shell and full Chromium were investigated with chromiumSandbox=true; no OS protections were disabled. See results/playwright-diagnostic.json. Run npm run browsers and npm run verify in a normal terminal/CI. GitHub Actions has not completed a remote run yet.
 
 Use npm run verify to refresh machine-readable command outcomes; it returns nonzero on any failure or blocked test. Local detailed logs are ignored under work/. npm run report regenerates this document from evidence; browser observations require actual manual updates.

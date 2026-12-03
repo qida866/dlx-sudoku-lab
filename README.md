@@ -4,9 +4,10 @@ Algorithm X with Dancing Links: a browser-only teaching application for Sudoku, 
 
 ## Install and run
 
-Install Node 22+ (this local run used Node 24.14.0). Clone your team's repository, then:
+Install Node 22+ (this local run used Node 24.14.0). Clone the private team repository (owner invitation required), then:
 
 ```bash
+git clone https://github.com/qida866/dlx-sudoku-lab.git
 cd dlx-sudoku-lab
 npm ci
 npm run dev
@@ -69,7 +70,7 @@ Raw evidence: `results/benchmark.json`, `results/benchmark.csv`, and browser-rea
 ## Submission and collaboration
 
 - **TEAM_GUIDE.md**: four-person responsibilities, code study, branches/PRs and individual reports.
-- **GITHUB_SETUP.md**: exact manual repository and push steps. No remote has been created or pushed by this preparation.
+- **GITHUB_SETUP.md**: exact manual repository and push steps. The private repository is `qida866/dlx-sudoku-lab`; see `results/github-delivery.json` for the recorded upload and CI status.
 - **VERCEL_DEPLOYMENT.md**: Vite / `npm ci` / `npm run build` / `dist` / Node 22.x; no environment variables. Public deployment requires your choice and approval. Leave `BASE_PATH` unset for Vercel. Optional GitHub Pages uses its manual workflow and repository base path.
 - **docs/DEMO_SCRIPT.md**: five-minute live sequence within the 20-minute presentation.
 - **docs/OFFLINE_DEMO.md**: `npm run pack:demo`, transfer `release/dlx-sudoku-lab-offline.tar.gz`, then run `node scripts/offline-server.mjs`. Requires Node but no npm install or network on the demo laptop.

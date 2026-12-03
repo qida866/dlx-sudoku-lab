@@ -1,25 +1,19 @@
-# Connect the prepared local repository to GitHub
+# Private GitHub repository
 
-Local Git initialization and an initial commit are prepared by this task. No remote is configured and nothing has been pushed. Inspect `git status` and `git log -1` first.
+Repository: https://github.com/qida866/dlx-sudoku-lab. Visibility: PRIVATE. The local origin points to this repository. See results/github-delivery.json for the actual latest upload and CI status.
 
-## Owner's exact next steps
-
-1. On GitHub, create an **empty** repository under the desired account or organization. Choose private while coordinating if appropriate. Do not initialize a second README, license or .gitignore there. Copy its HTTPS or SSH URL.
-2. In this project's terminal, substitute that URL for the placeholder below. This is the manual approval point for sending the repository to GitHub.
+## Clone and contribute
 
 ```bash
-cd /path/to/dlx-sudoku-lab
-git status
-git log -1 --oneline
-git remote add origin https://github.com/OWNER/REPOSITORY.git
-git remote -v
-git push -u origin main
+git clone https://github.com/qida866/dlx-sudoku-lab.git
+cd dlx-sudoku-lab
+npm ci
+npm run dev
 ```
 
-If origin already exists because you connected it later, inspect it before changing it: `git remote get-url origin`. Only if you intend to replace that destination, use `git remote set-url origin YOUR_REPOSITORY_URL`. Do not force-push over an unrelated repository. If the remote has independent history, coordinate a normal merge or use an empty repository.
+The owner invites the other three teammates at https://github.com/qida866/dlx-sudoku-lab/settings/access with **Add people**. Each teammate accepts and uses their own GitHub credentials. Do not share tokens or make the repository public to grant access. TEAM_GUIDE.md describes branches, reviews and assignments.
 
-3. Invite actual teammate accounts through repository Settings → Collaborators. They accept and clone as described in TEAM_GUIDE.md.
-4. Inspect the Verify workflow results. It does not deploy. Set main branch review/status rules if available. Decide with the team which license, if any, to add before inviting general code reuse; no license was invented on the team's behalf.
+For later authorized changes, use normal commits and `git push origin main` or a PR branch. Do not force-push. No unrelated repositories, including GIIM, were changed. Git credential helpers were not changed globally.
 
 ## Included and excluded
 

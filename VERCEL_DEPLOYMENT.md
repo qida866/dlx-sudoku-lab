@@ -6,7 +6,7 @@
 
 | Setting | Value |
 |---|---|
-| Import | Owner-approved GitHub repository |
+| Import | Private GitHub repository `qida866/dlx-sudoku-lab` |
 | Framework preset | Vite |
 | Root directory | Repository root (`.`) |
 | Install command | `npm ci` |
@@ -44,3 +44,8 @@ The production checker starts a temporary loopback HTTP server, tests deep-route
 ## Optional GitHub Pages
 
 The legacy Pages workflow is manual-only. It rebuilds with BASE_PATH set to the repository subpath and writes a 404.html fallback. GitHub Pages deep-link responses can retain a 404 HTTP status even when the application renders; Vercel's rewrite is preferable for clean route refreshes. The Pages workflow must not be dispatched until separately approved.
+
+## Remaining owner authorization for an online classroom site
+The source repository exists privately at https://github.com/qida866/dlx-sudoku-lab. No Vercel account or project has been linked by this task. The owner must sign in at https://vercel.com/new, authorize the Vercel GitHub integration for **only dlx-sudoku-lab**, and approve creating/deploying the new static project under the intended account. Do not select, relink or change GIIM. Keep the GitHub source private. A deployed website may be publicly reachable even with private source code; choose the intended website access separately and do not enable a paid protection feature or paid plan without approval.
+
+Use the exact settings above, then share the resulting verified HTTPS website URL with classmates. Repository collaborator access alone does not create a website URL. After deployment, verify all five page routes and refreshes, a worker solve, a quick benchmark, recorded results and both downloads. No successful deployment URL can be supplied until this publication step actually completes.

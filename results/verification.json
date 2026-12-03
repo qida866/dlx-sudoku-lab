@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T22:22:36.818Z",
+  "checkedAt": "2026-12-03T22:45:27.688Z",
   "sourceSha256": "2eed544359c93a7aa0cfa7f2480252ec272dcee0166dc82aa8344549444a5863",
   "runtime": "v24.14.0",
   "platform": "darwin",
@@ -9,7 +9,7 @@
       "command": "npm run test -- --reporter=json --outputFile=work/unit-results.json",
       "status": "passed",
       "exitCode": 0,
-      "elapsedMs": 1808,
+      "elapsedMs": 1878,
       "tests": {
         "passed": 31,
         "failed": 0,
@@ -21,7 +21,7 @@
       "command": "npm run test:coverage",
       "status": "passed",
       "exitCode": 0,
-      "elapsedMs": 1997,
+      "elapsedMs": 2046,
       "coverage": {
         "lines": {
           "total": 770,
@@ -60,35 +60,35 @@
       "command": "npm run typecheck",
       "status": "passed",
       "exitCode": 0,
-      "elapsedMs": 714
+      "elapsedMs": 779
     },
     {
       "check": "lint",
       "command": "npm run lint",
       "status": "passed",
       "exitCode": 0,
-      "elapsedMs": 458
+      "elapsedMs": 577
     },
     {
       "check": "build",
       "command": "npm run build",
       "status": "passed",
       "exitCode": 0,
-      "elapsedMs": 1086
+      "elapsedMs": 1141
     },
     {
       "check": "production",
       "command": "npm run check:production",
       "status": "passed",
       "exitCode": 0,
-      "elapsedMs": 108
+      "elapsedMs": 111
     },
     {
       "check": "e2e",
       "command": "npm run test:e2e",
       "status": "blocked",
       "exitCode": 1,
-      "elapsedMs": 3884,
+      "elapsedMs": 4077,
       "reason": "Browser process launch denied/closed before assertions; see local work log and playwright-diagnostic.json"
     },
     {
@@ -96,7 +96,7 @@
       "command": "npm run test:e2e:production",
       "status": "blocked",
       "exitCode": 1,
-      "elapsedMs": 5718,
+      "elapsedMs": 5748,
       "reason": "Browser process launch denied/closed before assertions; see local work log and playwright-diagnostic.json"
     }
   ]
