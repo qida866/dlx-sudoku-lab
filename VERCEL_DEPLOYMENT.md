@@ -1,6 +1,6 @@
 # Vercel deployment preparation
 
-**Status: configured locally, not deployed.** No Vercel project, paid resource, account linkage or public URL was created. Local production checks are not evidence of successful provider deployment.
+**Status: owner-authorized Hobby deployment, awaiting usable CLI authentication.** GitHub source is uploaded privately and CI passed all checks, including 9 development and 9 production browser scenarios. No Vercel project or public URL has been created yet. The owner completed login in Terminal, but this execution environment cannot currently read the saved login; the project-local configuration is ignored by both Git and Vercel.
 
 ## Exact settings
 
@@ -20,7 +20,7 @@
 
 Vercel's official [Vite SPA guide](https://vercel.com/docs/frameworks/frontend/vite) documents the index.html rewrite used here. [Rewrites documentation](https://vercel.com/docs/routing/rewrites) explains provider routing. Existing static assets must continue to serve their actual bytes; the fallback is for application routes. These sources were checked during preparation on December 3, 2026.
 
-## Manual publication steps — after owner approval
+## Publication steps — owner approval already granted
 
 1. Complete GITHUB_SETUP.md and confirm the Verify workflow passes (or understand and resolve any actual blocker).
 2. Sign in to Vercel using the intended owner/team account. Select Add New → Project, import the repository, and use the settings above. Grant only the repository access you intend.
@@ -46,6 +46,6 @@ The production checker starts a temporary loopback HTTP server, tests deep-route
 The legacy Pages workflow is manual-only. It rebuilds with BASE_PATH set to the repository subpath and writes a 404.html fallback. GitHub Pages deep-link responses can retain a 404 HTTP status even when the application renders; Vercel's rewrite is preferable for clean route refreshes. The Pages workflow must not be dispatched until separately approved.
 
 ## Remaining owner authorization for an online classroom site
-The source repository exists privately at https://github.com/qida866/dlx-sudoku-lab. No Vercel account or project has been linked by this task. The owner must sign in at https://vercel.com/new, authorize the Vercel GitHub integration for **only dlx-sudoku-lab**, and approve creating/deploying the new static project under the intended account. Do not select, relink or change GIIM. Keep the GitHub source private. A deployed website may be publicly reachable even with private source code; choose the intended website access separately and do not enable a paid protection feature or paid plan without approval.
+The source repository exists privately at https://github.com/qida866/dlx-sudoku-lab. No Vercel account or project has been linked by this task. The owner has approved a free Hobby deployment. The remaining blocker is CLI authentication access. Alternatively, sign in at https://vercel.com/new and authorize the Vercel GitHub integration for **only dlx-sudoku-lab** to import this static project. Do not select, relink or change GIIM. Keep the GitHub source private. A deployed website may be publicly reachable even with private source code; choose the intended website access separately and do not enable a paid protection feature or paid plan without approval.
 
 Use the exact settings above, then share the resulting verified HTTPS website URL with classmates. Repository collaborator access alone does not create a website URL. After deployment, verify all five page routes and refreshes, a worker solve, a quick benchmark, recorded results and both downloads. No successful deployment URL can be supplied until this publication step actually completes.

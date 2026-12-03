@@ -41,7 +41,7 @@ npm run report                # regenerate reports from saved evidence
 
 Individual commands: `npm test`, `npm run test:coverage`, `npm run typecheck`, `npm run lint`, `npm run build`, `npm run test:e2e`, `npm run test:e2e:production`. Linux CI installs browser system dependencies with `node scripts/playwright.mjs install --with-deps chromium`.
 
-Read **FINAL_DELIVERY_REPORT.md** and **docs/TESTING_AND_VERIFICATION.md** for actual current outcomes. The macOS execution sandbox blocks standalone Chromium before assertions; a blocked suite is not a pass. The supported in-app browser provides separate observations. Rerun the suite from a normal terminal or CI; do not disable OS security.
+Read **FINAL_DELIVERY_REPORT.md** and **docs/TESTING_AND_VERIFICATION.md** for actual current outcomes. GitHub Actions [run 47223517937](https://github.com/qida866/dlx-sudoku-lab/actions/runs/47223517937) passed 31 unit/invariant tests, 9 development E2E tests and 9 production E2E tests, plus coverage, types, lint, build and production checks. CI uses system Chrome with its sandbox enabled. This agent’s local macOS sandbox still blocks Chromium before assertions; that local blocker is recorded separately. Do not disable OS security.
 
 ## Reproduce experiments
 
@@ -71,7 +71,7 @@ Raw evidence: `results/benchmark.json`, `results/benchmark.csv`, and browser-rea
 
 - **TEAM_GUIDE.md**: four-person responsibilities, code study, branches/PRs and individual reports.
 - **GITHUB_SETUP.md**: exact manual repository and push steps. The private repository is `qida866/dlx-sudoku-lab`; see `results/github-delivery.json` for the recorded upload and CI status.
-- **VERCEL_DEPLOYMENT.md**: Vite / `npm ci` / `npm run build` / `dist` / Node 22.x; no environment variables. Public deployment requires your choice and approval. Leave `BASE_PATH` unset for Vercel. Optional GitHub Pages uses its manual workflow and repository base path.
+- **VERCEL_DEPLOYMENT.md**: Vite / `npm ci` / `npm run build` / `dist` / Node 22.x; no environment variables. Free-plan public deployment is owner-authorized; actual status is recorded in the deployment guide. Leave `BASE_PATH` unset for Vercel. Optional GitHub Pages uses its manual workflow and repository base path.
 - **docs/DEMO_SCRIPT.md**: five-minute live sequence within the 20-minute presentation.
 - **docs/OFFLINE_DEMO.md**: `npm run pack:demo`, transfer `release/dlx-sudoku-lab-offline.tar.gz`, then run `node scripts/offline-server.mjs`. Requires Node but no npm install or network on the demo laptop.
 

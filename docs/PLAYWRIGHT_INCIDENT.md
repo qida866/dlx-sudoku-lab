@@ -16,3 +16,6 @@ The fix is in `src/components/Playback.tsx`, commit `ae4a5b3`. Subsequent local 
 
 ## First GitHub Actions run
 Run 47222600174 passed core checks but the Linux host blocked bundled Chromium before assertions with “No usable sandbox.” CI now uses the Ubuntu 24.04 runner’s installed Chrome through `PLAYWRIGHT_CHANNEL=chrome`, whose normal install path is covered by the existing OS AppArmor policy. `chromiumSandbox: true` remains enabled. No AppArmor policy, kernel setting, OS protection or test assertion was weakened. See Chromium’s official explanation: https://chromium.googlesource.com/chromium/src/+/main/docs/security/apparmor-userns-restrictions.md.
+
+## Successful full rerun
+GitHub Actions run [47223517937](https://github.com/qida866/dlx-sudoku-lab/actions/runs/47223517937), commit a83d425, passed all 31 unit/invariant tests, all 9 development and all 9 production browser tests. The original teaching-example test and both export tests passed. Types, lint, coverage, build and production checks also passed. Actual artifact evidence is preserved in results/ci-verification.json. The local macOS launch limitation remains separate from this successful CI result.

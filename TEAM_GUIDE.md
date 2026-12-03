@@ -2,7 +2,7 @@
 
 ## Repository access and local setup
 
-The private repository is https://github.com/qida866/dlx-sudoku-lab. For a private repository, invite the other three actual GitHub accounts under Settings → Collaborators (or organization team access). Members accept their invitations. No invitations or pushes were sent by the development agent.
+The private repository is https://github.com/qida866/dlx-sudoku-lab. For a private repository, invite the other three actual GitHub accounts under Settings → Collaborators (or organization team access). Members accept their invitations. The project has been pushed to main and CI passed. Teammate invitations have not been sent; the owner needs the three GitHub usernames.
 
 Use your own GitHub authentication (SSH key or HTTPS credential manager). Do not share credentials or commit tokens. Each member configures their own name/email locally before contributing.
 
@@ -42,7 +42,7 @@ git commit -m "Explain reverse restoration and extend invariant coverage"
 git push -u origin member-2/dlx-invariant-explanation
 ```
 
-The teammate executing these commands decides when to push their work. Open a PR on GitHub from the branch to main. Explain the problem, change and actual verification. Request another member's review. Do not claim a command passed if you did not execute it. Resolve merge conflicts on the branch and rerun affected checks. The owner should configure main branch protection with review and the Verify CI check if the repository/account supports it. Do not enable a deployment integration until the owner approves publication.
+The teammate executing these commands decides when to push their work. Open a PR on GitHub from the branch to main. Explain the problem, change and actual verification. Request another member's review. Do not claim a command passed if you did not execute it. Resolve merge conflicts on the branch and rerun affected checks. The owner should configure main branch protection with review and the Verify CI check if the repository/account supports it. The owner has approved a public Vercel Hobby deployment while keeping this repository private. Only configure this project; do not modify unrelated repositories.
 
 ## Project structure
 

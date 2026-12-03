@@ -1,0 +1,114 @@
+{
+  "checkedAt": "2026-12-03T23:04:59.347Z",
+  "sourceSha256": "f70e49c4a28b4d5d25cdb36798be3671b989af07853a99eb42c68685d6116881",
+  "runtime": "v22.23.5",
+  "platform": "linux",
+  "results": [
+    {
+      "check": "unit",
+      "command": "npm run test -- --reporter=json --outputFile=work/unit-results.json",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 6703,
+      "tests": {
+        "passed": 31,
+        "failed": 0,
+        "total": 31
+      }
+    },
+    {
+      "check": "coverage",
+      "command": "npm run test:coverage",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 4921,
+      "coverage": {
+        "lines": {
+          "total": 770,
+          "covered": 770,
+          "skipped": 0,
+          "pct": 100
+        },
+        "statements": {
+          "total": 770,
+          "covered": 770,
+          "skipped": 0,
+          "pct": 100
+        },
+        "functions": {
+          "total": 49,
+          "covered": 49,
+          "skipped": 0,
+          "pct": 100
+        },
+        "branches": {
+          "total": 281,
+          "covered": 273,
+          "skipped": 0,
+          "pct": 97.15
+        },
+        "branchesTrue": {
+          "total": 0,
+          "covered": 0,
+          "skipped": 0,
+          "pct": 100
+        }
+      }
+    },
+    {
+      "check": "typecheck",
+      "command": "npm run typecheck",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 4326
+    },
+    {
+      "check": "lint",
+      "command": "npm run lint",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 2075
+    },
+    {
+      "check": "build",
+      "command": "npm run build",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 6095
+    },
+    {
+      "check": "production",
+      "command": "npm run check:production",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 328
+    },
+    {
+      "check": "e2e",
+      "command": "npm run test:e2e",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 47688,
+      "tests": {
+        "passed": 9,
+        "failed": 0,
+        "total": 9
+      }
+    },
+    {
+      "check": "e2e-production",
+      "command": "npm run test:e2e:production",
+      "status": "passed",
+      "exitCode": 0,
+      "elapsedMs": 23989,
+      "tests": {
+        "passed": 9,
+        "failed": 0,
+        "total": 9
+      }
+    }
+  ],
+  "evidenceSource": "GitHub Actions verification-evidence artifact, run 47223517937",
+  "headSha": "a83d425fe849ec86fd3fe078e21e8077bc334125",
+  "url": "https://github.com/qida866/dlx-sudoku-lab/actions/runs/47223517937"
+}
